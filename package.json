@@ -1,0 +1,8 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@shanto-kumar/image-to-text-convert": "^2.0.2",
+    "https": "^1.0.0",
+    "telegraf": "^4.16.3"
+  }
+}
